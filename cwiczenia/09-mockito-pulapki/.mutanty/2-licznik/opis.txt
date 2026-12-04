@@ -1,0 +1,1 @@
+sendReminders zwraca 0 zamiast liczby wysłanych maili

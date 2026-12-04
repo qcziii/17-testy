@@ -1,0 +1,1 @@
+średni rabat dzielony przez liczbę rabatów + 1

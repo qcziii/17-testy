@@ -1,0 +1,1 @@
+w JSON pole "year" nazywa się "publishedYear" (zmiana kontraktu API)

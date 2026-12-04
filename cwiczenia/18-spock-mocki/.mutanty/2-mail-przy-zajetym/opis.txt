@@ -1,0 +1,1 @@
+mail powitalny wysyłany, zanim sprawdzono, czy e-mail jest wolny

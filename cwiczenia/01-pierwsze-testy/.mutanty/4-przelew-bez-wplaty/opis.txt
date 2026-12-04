@@ -1,0 +1,1 @@
+przelew zabiera pieniądze z konta, ale nie dodaje ich na konto docelowe

@@ -1,0 +1,1 @@
+pierwszy koszyk dostaje id cart-0

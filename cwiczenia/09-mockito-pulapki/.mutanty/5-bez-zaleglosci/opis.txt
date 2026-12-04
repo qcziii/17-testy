@@ -1,0 +1,1 @@
+remindOne wysyła mail klientowi bez zaległości

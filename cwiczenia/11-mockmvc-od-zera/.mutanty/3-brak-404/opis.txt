@@ -1,0 +1,1 @@
+brak obsługi BookNotFoundException: zamiast 404 leci błąd 500

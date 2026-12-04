@@ -1,0 +1,1 @@
+nazwa klienta zapisywana ze spacjami

@@ -1,0 +1,1 @@
+rezerwacja zawsze trafia do wydarzenia 1, niezależnie od adresu

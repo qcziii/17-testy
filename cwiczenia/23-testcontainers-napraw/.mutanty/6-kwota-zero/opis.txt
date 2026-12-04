@@ -1,0 +1,1 @@
+zamówienie na 0 zł przechodzi walidację

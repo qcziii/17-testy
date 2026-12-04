@@ -1,0 +1,1 @@
+rabat 20% liczony dopiero od 4. dnia (PriceCalculator)

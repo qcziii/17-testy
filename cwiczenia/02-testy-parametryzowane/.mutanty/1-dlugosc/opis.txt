@@ -1,0 +1,1 @@
+numer z 12 cyframi (poprawny PESEL + dodatkowa cyfra) jest uznawany za poprawny

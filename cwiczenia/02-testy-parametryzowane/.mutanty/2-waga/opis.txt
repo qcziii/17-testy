@@ -1,0 +1,1 @@
+zła waga dwóch ostatnich cyfr przy liczeniu cyfry kontrolnej

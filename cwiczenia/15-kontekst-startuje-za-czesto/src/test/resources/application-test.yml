@@ -1,0 +1,4 @@
+# profile "test": nothing different for now
+logging:
+  level:
+    pl.kurs.testing: INFO

@@ -1,0 +1,1 @@
+findActiveUpTo pomija produkty dokładnie w cenie max

@@ -1,0 +1,1 @@
+VAT liczony od ceny jednostkowej zamiast od wartości netto (ignoruje ilość)

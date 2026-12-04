@@ -1,0 +1,1 @@
+rabat klubowy 10% tylko od jednego dnia, a nie od całości (PriceCalculator)

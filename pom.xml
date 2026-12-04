@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Parent and aggregator of all exercises. `mvn test-compile` in this directory compiles everything at once
+     (and opens all exercises together in IntelliJ). Each exercise is its own module with its own pom.xml. -->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>4.0.10</version>
+        <relativePath/>
+    </parent>
+    <groupId>pl.kurs</groupId>
+    <artifactId>testy</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+
+    <properties>
+        <java.version>21</java.version>
+        <!-- Spock for Groovy 5 (Spring Boot 4.0 manages Groovy 5.0.x). -->
+        <spock.version>2.5-groovy-5.0</spock.version>
+        <gmavenplus.version>5.1.0</gmavenplus.version>
+    </properties>
+
+    <modules>
+<module>cwiczenia/01-pierwsze-testy</module>
+        <module>cwiczenia/02-testy-parametryzowane</module>
+        <module>cwiczenia/03-assertj</module>
+        <module>cwiczenia/04-czerwone-testy-dobry-kod</module>
+        <module>cwiczenia/05-falszywie-zielone</module>
+        <module>cwiczenia/06-kolejnosc-i-wspolny-stan</module>
+        <module>cwiczenia/07-u-mnie-dziala-na-ci-nie</module>
+        <module>cwiczenia/08-mockito-od-zera</module>
+        <module>cwiczenia/09-mockito-pulapki</module>
+        <module>cwiczenia/10-test-czy-kod</module>
+        <module>cwiczenia/11-mockmvc-od-zera</module>
+        <module>cwiczenia/12-mockmvc-po-migracji</module>
+        <module>cwiczenia/13-springboottest-od-zera</module>
+        <module>cwiczenia/14-dane-przeciekaja</module>
+        <module>cwiczenia/15-kontekst-startuje-za-czesto</module>
+        <module>cwiczenia/16-datajpatest-od-zera</module>
+        <module>cwiczenia/17-spock-pierwsza-specyfikacja</module>
+        <module>cwiczenia/18-spock-mocki</module>
+        <module>cwiczenia/19-spock-pulapki</module>
+        <module>cwiczenia/20-spock-i-spring</module>
+        <module>cwiczenia/21-testcontainers-od-zera</module>
+        <module>cwiczenia/22-h2-to-nie-postgres</module>
+        <module>cwiczenia/23-testcontainers-napraw</module>
+        <module>cwiczenia/24-projekt-koncowy</module>
+        
+    </modules>
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>org.spockframework</groupId>
+                <artifactId>spock-bom</artifactId>
+                <version>${spock.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+    <build>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-surefire-plugin</artifactId>
+                    <configuration>
+                        <!-- Which classes are tests: names ending with Test, Tests or Spec (Spock). Other names are NOT run! -->
+                        <includes>
+                            <include>**/*Test.java</include>
+                            <include>**/*Tests.java</include>
+                            <include>**/*Spec.java</include>
+                        </includes>
+                        <!-- Application logs from the tests go to target/surefire-reports/*-output.txt, not to the screen. -->
+                        <redirectTestOutputToFile>true</redirectTestOutputToFile>
+                        <trimStackTrace>true</trimStackTrace>
+                        <!-- Test names from @DisplayName (and Spock feature names) in the reports and in check.sh. -->
+                        <statelessTestsetReporter implementation="org.apache.maven.plugin.surefire.extensions.junit5.JUnit5Xml30StatelessReporter">
+                            <usePhrasedTestCaseMethodName>true</usePhrasedTestCaseMethodName>
+                        </statelessTestsetReporter>
+                    </configuration>
+                </plugin>
+                <!-- Compiles Groovy (Spock) tests from src/test/groovy. Exercises with Spock add this plugin in <plugins>. -->
+                <plugin>
+                    <groupId>org.codehaus.gmavenplus</groupId>
+                    <artifactId>gmavenplus-plugin</artifactId>
+                    <version>${gmavenplus.version}</version>
+                    <executions>
+                        <execution>
+                            <goals>
+                                <goal>addTestSources</goal>
+                                <goal>compileTests</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                </plugin>
+            </plugins>
+        </pluginManagement>
+    </build>
+</project>

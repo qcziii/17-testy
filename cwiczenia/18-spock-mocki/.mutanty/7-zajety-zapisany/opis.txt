@@ -1,0 +1,1 @@
+użytkownik z zajętym e-mailem i tak jest zapisywany (sprawdzenie po zapisie)

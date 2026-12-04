@@ -1,0 +1,1 @@
+powiadomienie o wypożyczeniu jeszcze niezapisanym (bez id) (RentalService)

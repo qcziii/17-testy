@@ -1,0 +1,1 @@
+cena w EUR nie jest przeliczana (zwraca kwotę w złotych z etykietą EUR)

@@ -1,0 +1,1 @@
+brak wolnych miejsc daje błąd 500 zamiast 409

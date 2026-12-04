@@ -1,0 +1,1 @@
+uczeń bez ocen dostaje promocję zamiast wyjątku

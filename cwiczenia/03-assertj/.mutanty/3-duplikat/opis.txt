@@ -1,0 +1,1 @@
+druga książka z tym samym ISBN po cichu nadpisuje pierwszą

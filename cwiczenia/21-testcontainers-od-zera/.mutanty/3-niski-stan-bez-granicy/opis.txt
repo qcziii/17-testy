@@ -1,0 +1,1 @@
+lowStock pomija produkty ze stanem równym progowi

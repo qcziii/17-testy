@@ -1,0 +1,1 @@
+zwrócony sprzęt nadal liczy się jako wypożyczony (RentalRepository.isRented)

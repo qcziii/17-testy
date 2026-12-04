@@ -1,0 +1,1 @@
+odpowiedź 400 nie mówi, które pola są złe (brak "errors")

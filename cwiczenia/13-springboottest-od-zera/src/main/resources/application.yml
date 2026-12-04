@@ -1,0 +1,7 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:library
+  jpa:
+    open-in-view: false
+    # data.sql runs after Hibernate creates the tables
+    defer-datasource-initialization: true

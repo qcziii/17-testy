@@ -1,0 +1,1 @@
+wyszukiwanie po nazwie rozróżnia wielkość liter

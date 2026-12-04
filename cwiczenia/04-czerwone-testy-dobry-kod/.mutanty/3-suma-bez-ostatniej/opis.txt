@@ -1,0 +1,1 @@
+suma brutto pomija ostatnią pozycję faktury

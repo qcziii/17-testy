@@ -1,0 +1,1 @@
+VAT zaokrąglany HALF_DOWN (0.115 -> 0.11)

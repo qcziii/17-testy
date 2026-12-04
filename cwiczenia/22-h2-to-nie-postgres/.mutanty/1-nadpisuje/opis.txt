@@ -1,0 +1,1 @@
+kolejny zakup nadpisuje punkty zamiast je dodać

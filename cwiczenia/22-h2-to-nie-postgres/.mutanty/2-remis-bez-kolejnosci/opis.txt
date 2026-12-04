@@ -1,0 +1,1 @@
+przy równej liczbie punktów kolejność jest przypadkowa (brak sortowania po kliencie)

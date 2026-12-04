@@ -1,0 +1,1 @@
+PESEL z cyfrą kontrolną 0 jest odrzucany

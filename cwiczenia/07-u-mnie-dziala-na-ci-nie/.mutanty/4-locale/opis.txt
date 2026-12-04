@@ -1,0 +1,1 @@
+formatowanie ignoruje podany Locale (używa domyślnego z systemu)

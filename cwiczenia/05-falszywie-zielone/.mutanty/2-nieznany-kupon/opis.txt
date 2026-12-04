@@ -1,0 +1,1 @@
+nieznany kupon jest po cichu ignorowany (zamówienie bez rabatu zamiast wyjątku)

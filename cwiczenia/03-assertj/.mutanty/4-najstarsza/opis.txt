@@ -1,0 +1,1 @@
+newestBy zwraca najstarszą książkę autora

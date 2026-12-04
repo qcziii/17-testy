@@ -1,0 +1,1 @@
+oznaczenie zadania jako zrobione nie trafia do bazy (brak transakcji, zmiana encji przepada)

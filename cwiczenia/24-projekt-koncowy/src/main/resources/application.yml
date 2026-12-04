@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    # production database; tests start their own PostgreSQL in Docker (Testcontainers)
+    url: jdbc:postgresql://localhost:5432/rentals
+    username: rentals
+    password: rentals
+  sql:
+    init:
+      mode: always   # run schema.sql at startup

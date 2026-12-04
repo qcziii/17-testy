@@ -1,0 +1,1 @@
+usunięcie nie działa dla produktu z ilością większą niż 1

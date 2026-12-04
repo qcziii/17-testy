@@ -1,0 +1,1 @@
+ranking liczy największe zamówienie zamiast sumy

@@ -1,0 +1,1 @@
+POST zwraca 200 bez nagłówka Location zamiast 201

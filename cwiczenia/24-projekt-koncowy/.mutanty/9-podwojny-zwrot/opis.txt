@@ -1,0 +1,1 @@
+można drugi raz zwrócić to samo wypożyczenie (RentalRepository.markReturned)

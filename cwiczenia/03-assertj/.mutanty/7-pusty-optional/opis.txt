@@ -1,0 +1,1 @@
+newestBy dla autora bez książek rzuca wyjątek zamiast zwrócić pusty Optional

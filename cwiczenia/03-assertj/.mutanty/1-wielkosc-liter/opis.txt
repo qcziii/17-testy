@@ -1,0 +1,1 @@
+findByAuthor rozróżnia wielkość liter ("tolkien" nie znajduje "Tolkien")

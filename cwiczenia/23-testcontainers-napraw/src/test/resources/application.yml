@@ -1,0 +1,5 @@
+# every test run starts with a fresh schema
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop

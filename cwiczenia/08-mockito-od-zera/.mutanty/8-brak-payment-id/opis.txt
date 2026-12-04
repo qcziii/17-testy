@@ -1,0 +1,1 @@
+opłacone zamówienie nie zapamiętuje id płatności (nie da się potem zwrócić pieniędzy)

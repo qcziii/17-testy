@@ -1,0 +1,1 @@
+wyjątek InsufficientFundsException podaje całą kwotę wypłaty zamiast brakującej

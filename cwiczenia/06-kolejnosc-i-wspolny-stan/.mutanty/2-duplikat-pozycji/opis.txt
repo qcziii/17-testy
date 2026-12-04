@@ -1,0 +1,1 @@
+ponowne dodanie produktu tworzy drugą pozycję zamiast zwiększyć ilość

@@ -1,0 +1,1 @@
+lowStock zaczyna od największego stanu

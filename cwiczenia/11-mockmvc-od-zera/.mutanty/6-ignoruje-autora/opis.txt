@@ -1,0 +1,1 @@
+parametr ?author= jest ignorowany

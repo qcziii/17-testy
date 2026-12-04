@@ -1,0 +1,9 @@
+# Scripts must have LF line endings, also when cloned on Windows (Git Bash)
+*.sh text eol=lf
+# Source files: LF everywhere, so check.sh hashes are the same on every OS
+*.java text eol=lf
+*.groovy text eol=lf
+*.xml text eol=lf
+*.yml text eol=lf
+*.sql text eol=lf
+*.txt text eol=lf

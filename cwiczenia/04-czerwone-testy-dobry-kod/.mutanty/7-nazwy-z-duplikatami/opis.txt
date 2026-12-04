@@ -1,0 +1,1 @@
+productNames zwraca ten sam produkt dwa razy, jeśli występuje w dwóch pozycjach

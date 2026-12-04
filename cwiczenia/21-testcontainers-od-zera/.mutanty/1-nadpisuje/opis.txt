@@ -1,0 +1,1 @@
+dodanie towaru do istniejącego SKU nadpisuje stan zamiast go zwiększyć

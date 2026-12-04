@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/loyalty
+    username: loyalty
+    password: loyalty
+  sql:
+    init:
+      mode: always

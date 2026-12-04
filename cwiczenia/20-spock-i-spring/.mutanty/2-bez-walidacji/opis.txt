@@ -1,0 +1,1 @@
+liczba miejsc nie jest walidowana (0 albo 7 miejsc przechodzi)

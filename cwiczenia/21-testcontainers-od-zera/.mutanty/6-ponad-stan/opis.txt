@@ -1,0 +1,1 @@
+nie da się zdjąć całego stanu (warunek > zamiast >=)
