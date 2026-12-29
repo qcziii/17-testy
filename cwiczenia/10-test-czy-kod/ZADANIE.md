@@ -27,7 +27,7 @@ Ceny w groszach, bilet bazowy 40 zł (`4000`).
 
 ## Zadanie
 
-Dla każdego czerwonego przypadku zdecyduj, kto ma rację według regulaminu, i popraw **test albo kod**. Zapisz sobie (np. w komentarzu albo w odpowiedzi do prowadzącego), co było błędem w teście, a co w kodzie.
+Dla każdego czerwonego przypadku zdecyduj, kto ma rację według regulaminu, i popraw **test albo kod**. Zapisz sobie (np. w komentarzu), co było błędem w teście, a co w kodzie.
 
 ## Jak to jest sprawdzane
 
